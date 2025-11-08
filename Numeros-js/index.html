@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numeros Js</title>
+    <style>
+        body {
+
+            font: 12pt;
+            font: arial;
+        }
+
+        button {
+
+            font-size: 12pt;
+            padding: 30px;
+
+        }
+
+        #res {
+            margin-top: 20px;
+            background-color: #f5f5f5;
+            padding: 10px;
+            border-radius: 8px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Somar dos Numeros</h1>
+    <button onclick="somar()">Iniciar a soma</button>
+    <section id="res">
+        <p>O resultado vem aqui...</p>
+
+    </section>
+    <script>
+
+        function somar() {
+            let n1 = Number(window.prompt('Digite um numero'))
+            let n2 = Number(window.prompt('Digite outro numero'))
+
+            let soma = n1 + n2
+
+            let res = document.querySelector('section#res')
+            res.innerHTML = `<p>A soma entre <mark>${n1}</mark> e <mark>${n2}</mark> é igual a <strong>${soma}</strong>!</p>`
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=swap');
+
+
+
+body {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #fff;
+    margin-top: 24px;
+
+}
+
+.acao {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+
+
+h1 {
+    font: 20pt 'Archivo';
+    font-weight: 600;
+    color: #363636;
+    position: fixed;
+    /* fixa o h1 na tela */
+    top: 40px;
+    /* distância do topo */
+    left: 50%;
+    transform: translateX(-50%);
+    /* centraliza horizontalmente */
+    margin: 0;
+    margin-top: 13px;
+}
+
+
+
+#saida {
+    width: 400px;
+    height: 200px;
+    /* altura fixa */
+    overflow-y: auto;
+    /* cria rolagem quando tiver muito conteúdo */
+    border: none;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+
+
+}
+
+p {
+    font: 12pt Archivo;
+    font-weight: 300;
+
+
+}
+
+button {
+    font-size: 10pt;
+    padding: 1px;
+    border: none;
+    border-radius: 6px;
+    width: 150px;
+    height: 35px;
+    color: #363636;
+    background-color: #c2c2c2;
+    box-shadow: 6px 3px 7px rgb(121, 121, 121);
+}
+
+button:hover {
+    opacity: 0.8;
+    background-color: #919191;
+
+
+
+}
